@@ -48,7 +48,7 @@ Or use it through the user-facing `webgates` composition crate:
 webgates = { version = "1.2.0", default-features = false, features = ["authn", "codecs", "repositories", "secrets", "sessions"] }
 ```
 
-Minimum supported Rust version: `1.94`.
+Minimum supported Rust version: `1.95`.
 
 ## The mental model
 

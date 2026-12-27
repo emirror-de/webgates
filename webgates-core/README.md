@@ -51,7 +51,7 @@ Add this to your `Cargo.toml`:
 webgates-core = "1.1.1"
 ```
 
-Minimum supported Rust version: `1.94`.
+Minimum supported Rust version: `1.95`.
 
 ## The mental model
 

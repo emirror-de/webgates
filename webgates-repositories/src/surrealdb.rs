@@ -191,7 +191,7 @@ mod tests {
     use super::{DatabaseScope, SurrealDbRepository};
     use surrealdb::Surreal;
     use surrealdb::engine::local::Mem;
-    use surrealdb_types::{RecordId, SurrealValue};
+    use surrealdb_types::RecordId;
 
     #[derive(surrealdb_types::SurrealValue)]
     struct ScopeProbe {

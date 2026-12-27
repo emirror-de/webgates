@@ -2,7 +2,7 @@
 name = "webgates-tonic"
 version = "1.1.1"
 edition = "2024"
-rust-version = "1.94"
+rust-version = "1.95"
 license = "MIT"
 authors = ["Lewin Probst <info@emirror.de>"]
 description = "Tonic server-side transport adapter for webgates authentication and authorization."

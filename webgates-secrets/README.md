@@ -44,7 +44,7 @@ Or depend on the crate directly:
 webgates-secrets = "1.1.1"
 ```
 
-Minimum supported Rust version: `1.94`.
+Minimum supported Rust version: `1.95`.
 
 ## The mental model
 
