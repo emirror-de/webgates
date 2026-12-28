@@ -57,6 +57,7 @@ Our CI is designed with a **fast feedback loop** for contributors while maintain
 - **What it checks**: `cargo audit` and `cargo deny`
 - **When it runs**: After core validation completes
 - **Why important**: Maintains supply chain security
+- **Current exceptions**: See [Security Audit Status](SECURITY.md#12-security-audit-status) for the temporary SurrealDB exceptions and when to remove them. `cargo audit` still reports both findings.
 
 ### Examples validation (`examples`)
 - **Purpose**: Ensures example code compiles and runs
