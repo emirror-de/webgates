@@ -315,6 +315,11 @@ error!("Suspicious activity: {} failed attempts from {}", count, ip);
 
 This advisory is actively monitored and will be addressed when the upstream dependency (surrealdb) provides a solution. The decision to temporarily disable allows continued development while proper mitigations are implemented.
 
+**Temporary SurrealDB JWT exceptions in `cargo deny`**:
+[`deny.toml`](deny.toml) temporarily ignores `RUSTSEC-2026-0387` (`crypto-bigint` 0.5.5) and `RUSTSEC-2026-0620` (`curve25519-dalek` 4.1.3). SurrealDB 4.1.5 still requires `jsonwebtoken` 11, even though webgates directly uses 12. `cargo audit` uses a separate configuration and still reports both findings. Other advisories are tracked independently.
+
+On the next SurrealDB upgrade, check the locked dependency graph for all targets. Once SurrealDB uses `jsonwebtoken` 12 or otherwise removes both affected versions, remove the two exceptions and rerun `cargo deny check` and `cargo audit` to confirm that neither advisory is reported.
+
 **Audit Recommendations**:
 - Run `cargo audit` regularly in your projects
 - Monitor [RustSec Advisory Database](https://rustsec.org/advisories/)

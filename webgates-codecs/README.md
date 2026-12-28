@@ -40,7 +40,7 @@ webgates-codecs = "1.1.1"
 webgates-core = "1.1.1"
 ```
 
-Minimum supported Rust version: `1.94`.
+Minimum supported Rust version: `1.95`.
 
 ## Quick start
 

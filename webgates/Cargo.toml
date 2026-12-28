@@ -2,7 +2,7 @@
 name = "webgates"
 version = "1.2.0"
 edition = "2024"
-rust-version = "1.94"
+rust-version = "1.95"
 license = "MIT"
 authors = ["Lewin Probst <info@emirror.de>"]
 description = "Application-facing composition crate for webgates authentication and authorization."
@@ -89,7 +89,7 @@ webgates-secrets = { path = "../webgates-secrets", version = "1.1.1", optional =
 webgates-sessions = { path = "../webgates-sessions", version = "1.2.0", optional = true }
 
 [dev-dependencies]
-surrealdb = { version = "3", features = ["kv-mem"] }
+surrealdb = { workspace = true }
 tokio = { workspace = true, features = ["macros", "rt-multi-thread"] }
 tokio-test = "0.4.4"
 uuid = "1"

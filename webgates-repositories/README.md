@@ -56,14 +56,14 @@ SeaORM backend:
 webgates-repositories = { version = "1.1.1", features = ["sea-orm"] }
 ```
 
-SurrealDB backend:
+SurrealDB 4 backend:
 
 ```toml
 [dependencies]
 webgates-repositories = { version = "1.1.1", features = ["surrealdb"] }
 ```
 
-Minimum supported Rust version: `1.94`.
+Minimum supported Rust version: `1.95`.
 
 ## The mental model
 

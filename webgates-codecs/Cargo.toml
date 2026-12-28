@@ -2,7 +2,7 @@
 name = "webgates-codecs"
 version = "1.1.1"
 edition = "2024"
-rust-version = "1.94"
+rust-version = "1.95"
 license = "MIT"
 authors = ["Lewin Probst <info@emirror.de>"]
 description = "Framework-agnostic JWT codecs and validation helpers for webgates."

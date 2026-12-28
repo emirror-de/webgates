@@ -2,7 +2,7 @@
 name = "webgates-repositories"
 version = "1.1.1"
 edition = "2024"
-rust-version = "1.94"
+rust-version = "1.95"
 license = "MIT"
 authors = ["Lewin Probst <info@emirror.de>"]
 description = "Repository traits, storage backends, and repository services for webgates."
@@ -38,8 +38,8 @@ serde = { workspace = true }
 serde_json = { workspace = true, optional = true }
 strum = { workspace = true }
 subtle = { workspace = true }
-surrealdb = { version = "3", features = ["kv-mem"], optional = true }
-surrealdb-types = { version = "3", optional = true }
+surrealdb = { workspace = true, optional = true }
+surrealdb-types = { workspace = true, optional = true }
 thiserror = { workspace = true }
 tokio = { workspace = true, features = ["rt-multi-thread", "macros", "sync"] }
 tracing = { workspace = true }
